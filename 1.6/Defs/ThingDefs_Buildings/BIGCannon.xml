@@ -24,7 +24,7 @@
     <rotatable>false</rotatable>
     <size>(3,3)</size>
     <statBases>
-      <MaxHitPoints>1880</MaxHitPoints>
+      <MaxHitPoints>2080</MaxHitPoints>
       <Flammability>0</Flammability>
       <WorkToBuild>15000</WorkToBuild>
       <Mass>500</Mass>
@@ -37,8 +37,9 @@
     <hasTooltip>true</hasTooltip>
     <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
     <designationCategory>Security</designationCategory>
-    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
     <building>
+      <combatPower>300</combatPower>
       <ai_combatDangerous>true</ai_combatDangerous>
       <turretTopDrawSize>5</turretTopDrawSize>
       <turretTopOffset>(-0.1, 0.8)</turretTopOffset>
@@ -65,14 +66,19 @@
     <label>Devastator Cannon</label>
     <techLevel>Ultra</techLevel>
     <description>A heavy automatic turret. Its large-caliber shells do heavy damage over significant ranges, but its barrel must be refurbished after use. It cannot fire at close-up targets, and may explode when damaged.</description>
-    <uiIconPath>Things/Building/Security/GaussCannon_Icon</uiIconPath>
+    <uiIconPath>Things/Building/Security/DevastatorCannon_Icon</uiIconPath>
     <statBases>
       <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
     </statBases>
+    <!-- <stuffCategories>
+      <li>Metallic</li> 
+    </stuffCategories>
+    <costStuffCount>300</costStuffCount>  -->
     <costList>
-      <Steel>1550</Steel>
-      <Plasteel>200</Plasteel>
-      <Uranium>300</Uranium>
+      <Steel>1750</Steel>
+      <Plasteel>175</Plasteel>
+      <Uranium>150</Uranium>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
       <ComponentIndustrial>12</ComponentIndustrial>
       <ComponentSpacer>2</ComponentSpacer>
     </costList>
@@ -112,7 +118,7 @@
       </li>
     </comps>
     <building>
-      <turretGunDef>Gun_GravShipTurret</turretGunDef>
+      <turretGunDef>Gun_DevastatorCannon</turretGunDef>
       <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
     </building>
     <researchPrerequisites>
@@ -131,14 +137,14 @@
     <thingClass>Projectile_Explosive</thingClass>
     <projectile>
       <damageDef>Bomb</damageDef>
-      <explosionRadius>2.5</explosionRadius>
+      <explosionRadius>3</explosionRadius>
       <speed>80</speed>
       <stoppingPower>2.2</stoppingPower>
     </projectile>
      </ThingDef>
 
   <ThingDef ParentName="BaseWeaponTurret">
-    <defName>Gun_GravShipTurret</defName>
+    <defName>Gun_DevastatorCannon</defName>
     <label>Devastator Cannon</label>
     <description>A self-loading large-bore cannon designed to attach to a turret.</description>
     <graphicData>
@@ -158,7 +164,7 @@
         <forcedMissRadius>0.75</forcedMissRadius>
         <warmupTime>4</warmupTime>
         <minRange>8.9</minRange>
-        <range>50.9</range>
+        <range>42</range>
         <ticksBetweenBurstShots>120</ticksBetweenBurstShots>
         <burstShotCount>1</burstShotCount>
         <soundCast>Shot_Autocannon</soundCast>

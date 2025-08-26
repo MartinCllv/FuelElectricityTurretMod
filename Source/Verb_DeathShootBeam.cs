@@ -175,7 +175,7 @@ namespace FuelElectricityTurretMod
             if (verbShootBeam.verbProps.beamHitsNeighborCells)
             {
                 GenExplosion.DoExplosion(
-                    center: pos, map: verbShootBeam.Caster.Map, radius:3f, damType:this.verbProps.beamDamageDef, instigator: verbShootBeam.Caster,
+                    center: pos, map: verbShootBeam.Caster.Map, radius: this.verbProps.noiseRadius, damType:this.verbProps.beamDamageDef, instigator: verbShootBeam.Caster,
                     damAmount: 10, armorPenetration: 0.20f, explosionSound: this.verbProps.soundLanding, applyDamageToExplosionCellsNeighbors: true, chanceToStartFire: 0.7f, damageFalloff: true);
                 
                 for (int i = 0; i < 4; ++i)

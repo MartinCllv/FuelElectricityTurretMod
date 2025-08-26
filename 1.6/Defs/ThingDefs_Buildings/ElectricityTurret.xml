@@ -37,11 +37,12 @@
     <hasTooltip>true</hasTooltip>
     <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
     <designationCategory>Security</designationCategory>
-    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
     <building>
+      <combatPower>375</combatPower>
       <ai_combatDangerous>true</ai_combatDangerous>
       <turretTopDrawSize>5</turretTopDrawSize>
-      <turretTopOffset>(-0.1, 0.8)</turretTopOffset>
+      <turretTopOffset>(-0.03, 0.8)</turretTopOffset>
     </building>
     <placeWorkers>
       <li>PlaceWorker_TurretTop</li>
@@ -64,16 +65,20 @@
     <defName>Turret_ElectricalBeam</defName>
     <label>Energy Cannon</label>
     <description>Energy Cannon unleashes a devastating energy blast that destroys enemy targets with lethal precision.</description>
-    <uiIconPath>Things/Building/Security/OrbitalBeam_Turret</uiIconPath>
+    <uiIconPath>Things/Building/Security/EnergyCannonIcon</uiIconPath>
     <statBases>
       <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
     </statBases>
     <techLevel>Ultra</techLevel>
+    <!-- <stuffCategories>
+      <li>Metallic</li> 
+    </stuffCategories>
+    <costStuffCount>300</costStuffCount>  -->
     <costList>
-      <Steel>1200</Steel>
-      <Plasteel>150</Plasteel>
+      <Steel>1250</Steel>
+      <Plasteel>200</Plasteel>
       <ComponentIndustrial>12</ComponentIndustrial>
-      <ComponentSpacer>4</ComponentSpacer>
+      <ComponentSpacer>5</ComponentSpacer>
     </costList>
     <comps>
       <li Class="CompProperties_Explosive">
@@ -92,15 +97,15 @@
       <li Class="FuelElectricityTurretMod.CompProperties_Chargeable">
         <chargeCapacity>8000</chargeCapacity>
         <consumptionPerShoot>820</consumptionPerShoot>
-        <initialChargePercent>0.20</initialChargePercent>
+        <initialChargePercent>1</initialChargePercent>
         <efficiency>1</efficiency>
         <netPowerconsumptioOnCharge>2000</netPowerconsumptioOnCharge>
         <chargeRateStep>100</chargeRateStep>
 	  </li>
     </comps>
     <building>
-      <turretGunDef>Gun_OrbitalBeam</turretGunDef>
-      <turretBurstCooldownTime>2</turretBurstCooldownTime>
+      <turretGunDef>Gun_EnergyCannon</turretGunDef>
+      <turretBurstCooldownTime>3</turretBurstCooldownTime>
     </building>
 	<researchPrerequisites>
 	  <li>ElectricalArmamentResearch</li>
@@ -114,11 +119,11 @@
   
 
   <ThingDef ParentName="BaseWeaponTurret">
-      <defName>Gun_OrbitalBeam</defName>
+      <defName>Gun_EnergyCannon</defName>
       <label>Energy Cannon</label>
       <description>A self-loading large-bore cannon designed to attach to a turret.</description>
       <graphicData>
-        <texPath>Things/Building/Security/OrbitalBeam_Turret</texPath>
+        <texPath>Things/Building/Security/EnergyCannon_Turret</texPath>
         <graphicClass>Graphic_Single</graphicClass>
       </graphicData>
       <statBases>
@@ -135,8 +140,9 @@
         <li>
           <verbClass>FuelElectricityTurretMod.Verb_DeathShootBeam</verbClass>
           <hasStandardCommand>true</hasStandardCommand>
+          <noiseRadius>2.5</noiseRadius>
           <warmupTime>2.5</warmupTime>
-          <range>45</range>
+          <range>41</range>
           <minRange>5</minRange>
           <beamFullWidthRange>4</beamFullWidthRange>
           <burstShotCount>25</burstShotCount>
