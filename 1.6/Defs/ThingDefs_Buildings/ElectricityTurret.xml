@@ -63,7 +63,7 @@
 
   <ThingDef ParentName="FuelElectricityTurret">
     <defName>Turret_ElectricalBeam</defName>
-    <label>Energy Cannon</label>
+    <label>Force Blaster</label>
     <description>Energy Cannon unleashes a devastating energy blast that destroys enemy targets with lethal precision.</description>
     <uiIconPath>Things/Building/Security/EnergyCannonIcon</uiIconPath>
     <statBases>
@@ -120,7 +120,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
       <defName>Gun_EnergyCannon</defName>
-      <label>Energy Cannon</label>
+      <label>Force Blaster Beammer</label>
       <description>A self-loading large-bore cannon designed to attach to a turret.</description>
       <graphicData>
         <texPath>Things/Building/Security/EnergyCannon_Turret</texPath>
