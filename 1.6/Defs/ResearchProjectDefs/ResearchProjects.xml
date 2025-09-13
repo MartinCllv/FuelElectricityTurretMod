@@ -25,6 +25,7 @@
 		<techLevel>Spacer</techLevel>
 		<prerequisites>
 			<li>HeavyArmamentResearch</li>
+			<li>BeamWeapons</li>
 		</prerequisites>
 		<researchViewX>1.50</researchViewX>
 		<researchViewY>1.50</researchViewY>

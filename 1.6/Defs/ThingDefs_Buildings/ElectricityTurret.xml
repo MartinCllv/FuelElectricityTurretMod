@@ -63,8 +63,8 @@
 
   <ThingDef ParentName="FuelElectricityTurret">
     <defName>Turret_ElectricalBeam</defName>
-    <label>Force Blaster</label>
-    <description>Energy Cannon unleashes a devastating energy blast that destroys enemy targets with lethal precision.</description>
+    <label>Overload Beam</label>
+    <description>Overload Beam unleashes a devastating energy blast that destroys enemy with apocalyptic beams that erase anything in their path.</description>
     <uiIconPath>Things/Building/Security/EnergyCannonIcon</uiIconPath>
     <statBases>
       <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
@@ -97,7 +97,7 @@
       <li Class="FuelElectricityTurretMod.CompProperties_Chargeable">
         <chargeCapacity>8000</chargeCapacity>
         <consumptionPerShoot>820</consumptionPerShoot>
-        <initialChargePercent>1</initialChargePercent>
+        <initialChargePercent>0.35</initialChargePercent>
         <efficiency>1</efficiency>
         <netPowerconsumptioOnCharge>2000</netPowerconsumptioOnCharge>
         <chargeRateStep>100</chargeRateStep>
@@ -120,7 +120,7 @@
 
   <ThingDef ParentName="BaseWeaponTurret">
       <defName>Gun_EnergyCannon</defName>
-      <label>Force Blaster Beammer</label>
+      <label>Overload Beammer</label>
       <description>A self-loading large-bore cannon designed to attach to a turret.</description>
       <graphicData>
         <texPath>Things/Building/Security/EnergyCannon_Turret</texPath>

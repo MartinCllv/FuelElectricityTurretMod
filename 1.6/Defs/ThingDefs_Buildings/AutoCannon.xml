@@ -104,8 +104,8 @@
 				<li>Steel</li>
 			</thingDefs>
 		</fuelFilter>
-        <fuelCapacity>800</fuelCapacity>       <!-- 50 bursts -->
-        <fuelMultiplier>1</fuelMultiplier>  <!-- 32 steel per burst, 1600 per full rearm -->
+        <fuelCapacity>800</fuelCapacity>       <!-- 25 bursts -->
+        <fuelMultiplier>1</fuelMultiplier>  <!-- 64 steel per burst, 3200 per full rearm -->
         <initialFuelPercent>1</initialFuelPercent>
         <autoRefuelPercent>0.5</autoRefuelPercent>
         <showFuelGizmo>true</showFuelGizmo>
@@ -171,7 +171,7 @@
         <soundCast>Shot_Autocannon</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>18</muzzleFlashScale>
-        <consumeFuelPerShot>2</consumeFuelPerShot>
+        <consumeFuelPerShot>8</consumeFuelPerShot>
       </li>
     </verbs>
   </ThingDef>
@@ -274,7 +274,7 @@
         <fuelGizmoLabel>Barrel durability</fuelGizmoLabel>
         <outOfFuelMessage>Needs new barrel</outOfFuelMessage>
         <fuelFilter><thingDefs><li>Steel</li></thingDefs></fuelFilter>
-        <fuelCapacity>100</fuelCapacity>       <!-- 30 bursts -->
+        <fuelCapacity>350</fuelCapacity>       <!-- 30 bursts -->
         <fuelMultiplier>1</fuelMultiplier>  <!-- 2 steel per burst, 180 per full rearm -->
         <initialFuelPercent>1</initialFuelPercent>
         <autoRefuelPercent>0.5</autoRefuelPercent>
@@ -324,7 +324,7 @@
         <soundCast>Shot_Minigun</soundCast>
         <soundCastTail>GunTail_Medium</soundCastTail>
         <muzzleFlashScale>12</muzzleFlashScale>
-        <consumeFuelPerShot>0.5</consumeFuelPerShot>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
       </li>
     </verbs>
   </ThingDef>
