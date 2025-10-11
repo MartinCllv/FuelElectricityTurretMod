@@ -165,7 +165,7 @@
         <defaultProjectile>Bullet_AutoCannon</defaultProjectile>
         <warmupTime>3.5</warmupTime>
         <minRange>5</minRange>
-        <range>50</range>
+        <range>48.9</range>
         <ticksBetweenBurstShots>30</ticksBetweenBurstShots>
         <burstShotCount>7</burstShotCount>
         <soundCast>Shot_Autocannon</soundCast>

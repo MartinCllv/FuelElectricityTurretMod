@@ -95,8 +95,8 @@
       <li Class="CompProperties_Flickable"/>
       <li Class="CompProperties_Breakdownable"/>
       <li Class="FuelElectricityTurretMod.CompProperties_Chargeable">
-        <chargeCapacity>8000</chargeCapacity>
-        <consumptionPerShoot>820</consumptionPerShoot>
+        <chargeCapacity>9000</chargeCapacity>
+        <consumptionPerShoot>2575</consumptionPerShoot>
         <initialChargePercent>0.35</initialChargePercent>
         <efficiency>1</efficiency>
         <netPowerconsumptioOnCharge>2000</netPowerconsumptioOnCharge>
@@ -140,7 +140,7 @@
         <li>
           <verbClass>FuelElectricityTurretMod.Verb_DeathShootBeam</verbClass>
           <hasStandardCommand>true</hasStandardCommand>
-          <noiseRadius>2.5</noiseRadius>
+          <noiseRadius>2.5</noiseRadius> <!-- explosion radius -->
           <warmupTime>2.5</warmupTime>
           <range>41</range>
           <minRange>5</minRange>

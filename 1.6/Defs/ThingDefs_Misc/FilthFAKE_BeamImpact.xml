@@ -13,7 +13,7 @@
       <drawSize>2.2</drawSize>
     </graphicData>
     <filth>
-      <disappearsInDays>5~7</disappearsInDays>
+      <disappearsInDays>1~3</disappearsInDays>
       <cleaningWorkToReduceThickness>450</cleaningWorkToReduceThickness>
       <cleaningSound>Interact_CleanFilth_Dirt</cleaningSound>
       <maxThickness>1</maxThickness>
